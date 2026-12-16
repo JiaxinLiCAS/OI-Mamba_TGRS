@@ -91,7 +91,3 @@ python main.py --dataset MUUFL --window_size 7 --train_ratio 0.05 --gpu 0
 原训练脚本按测试集总体精度选择权重。若需要独立测试结果，请使用单独的验证集选择权重。
 
 The training script selects checkpoints by test-set overall accuracy. For an independent test estimate, use a separate validation set for checkpoint selection.
-
-## 致谢 | Acknowledgments
-
-This implementation builds on [E-Mamba](https://github.com/zhangyiyan001/E-Mamba) and uses selective scan components from [Mamba](https://github.com/state-spaces/mamba) and [VMamba](https://github.com/MzeroMiko/VMamba). See [NOTICE](NOTICE) for attribution.
