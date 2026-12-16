@@ -22,7 +22,9 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
-data/
+/data/*
+!/data/prepare_trento.py
+!/data/README.md
 models/
 results/
 *.mat

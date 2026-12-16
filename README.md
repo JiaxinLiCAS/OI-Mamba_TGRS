@@ -41,11 +41,29 @@ python -m pip install --no-build-isolation ./mamba/selective_scan_mu
 python -c "import selective_scan_cuda_core; from mamba.vmamba_1 import OIMamba"
 ~~~
 
+## 快速运行 Trento | Quick start
+
+完成上面的环境安装后，在仓库根目录执行以下命令。脚本从 [Trento 公开数据镜像](https://github.com/tyust-dayu/Trento/tree/929599b54968dbfaffe1d9511627fc8230ea732b) 下载并校验三份文件，转换为本项目需要的格式，然后用 GPU 0 训练一轮并生成分类图。无需手动重命名文件。
+
+After installation, run this command at the repository root to download and verify the Trento scene, prepare the inputs, train for one epoch on GPU 0 and generate classification maps.
+
+~~~bash
+python data/prepare_trento.py --run
+~~~
+
+在 **results/Trento/** 查看精度汇总和分类图，在 **models/Trento/** 查看权重。单轮示例只用于检查流程，不能代表论文精度。
+
+Check **results/Trento/** for the metrics and maps, and **models/Trento/** for the checkpoint. This one-epoch example checks the pipeline and does not reproduce the paper's accuracy.
+
+只准备数据可省略 --run。已有文件不会被覆盖。若无法直接下载，请参考 [离线导入说明](data/README.md)。
+
+Omit --run to prepare data only. Existing files are preserved. See the [offline instructions](data/README.md) if direct downloads fail.
+
 ## 数据准备 | Data preparation
 
-在仓库根目录创建 data 文件夹，将配准后的影像和标签按下表命名。数据集与训练权重需另行准备。
+手动准备数据时，请将配准后的影像和标签按下表命名，放入 data 文件夹。
 
-Create a data directory at the repository root. Place the aligned input images and ground-truth labels directly inside it. Datasets and pretrained weights are not included.
+For manual setup, place the aligned input images and ground-truth labels in the data directory. Datasets and pretrained weights are not included.
 
 | Dataset | HSI | LiDAR | Ground truth |
 | --- | --- | --- | --- |
