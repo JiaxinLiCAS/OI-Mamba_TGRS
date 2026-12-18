@@ -1,0 +1,36 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Model files (you may want to keep some of these)
+*.pth
+*.pkl
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+/data/*
+!/data/prepare_trento.py
+!/data/README.md
+models/
+results/
+*.mat
+*.pt
+*.so
+build/
+dist/
+*.egg-info/
+.pytest_cache/

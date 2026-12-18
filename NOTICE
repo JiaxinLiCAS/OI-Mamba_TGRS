@@ -1,0 +1,7 @@
+OI-Mamba adapts E-Mamba (Yiyan Zhang et al., Information Fusion 126, 103649).
+https://github.com/zhangyiyan001/E-Mamba
+https://doi.org/10.1016/j.inffus.2025.103649
+The upstream README identifies E-Mamba as Apache-2.0 (docs/Apache-2.0.txt).
+The adaptation includes OI-Mamba blocks, multimodal feature extraction,
+training, data processing and visualization. The scan sources retain
+their original notices. Figure 1 is from the OI-Mamba paper.

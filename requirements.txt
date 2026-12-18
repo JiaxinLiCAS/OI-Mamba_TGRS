@@ -1,0 +1,16 @@
+numpy
+scipy
+h5py
+scikit-learn
+matplotlib
+einops
+timm
+thop
+munkres
+mambapy
+fvcore
+packaging
+ninja
+wheel
+setuptools
+pytest
